@@ -1,4 +1,4 @@
-### Game Rules
+## Game Rules
 
 Game rules allow you to customize the behaviour of the bingo card generator and interface.  A description of each rule and their available values is below.
 
@@ -40,11 +40,11 @@ The generator will try to prevent similar categories from being chosen together 
 
 ---
 
-### Game Modes
+## Game Modes
 
 Game Modes are predefined sets of game rules.  Selecting one will update your existing rules with the chosen set.  Once a bingo card is generated, certain rules are locked and can no longer be changed.
 
-#### Standard
+### Standard
 
 The Standard game mode sets the following rules:
 
@@ -54,7 +54,7 @@ The Standard game mode sets the following rules:
     Allow Similar: No
     Star: wildcard
 
-#### Golf
+### Golf
 
 The Golf game mode sets the following rules:
 
