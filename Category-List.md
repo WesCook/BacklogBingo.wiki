@@ -1,4 +1,4 @@
-Category lists are JSON files that include categories and metadata to build bingo cards.  An example of a valid list [can be found here](https://github.com/WesCook/BacklogBingo/blob/main/public/event-lists/tildes-gaming-may-2024.json).
+Category lists are JSON files that include categories and metadata to build bingo cards.  An example of valid files [can be found here](/WesCook/BacklogBingo/tree/main/public/event-lists).
 
 All keys are required unless listed as optional.  Version 1 of the JSON format supports the following keys:
 
