@@ -46,6 +46,8 @@ A custom seed that biases the generator with a text-based seed.  By entering the
 
 This setting replaces the random number generator with a deterministic sequence of numbers based on a hash of the provided string.  This sequence is used when selecting categories and evaluating dynamic categories, but not for other random events (such as the card reveal or fireworks).
 
+No guarantees are made about seeded results remaining consistent between updates to the application.
+
 ---
 
 ## Game Modes
